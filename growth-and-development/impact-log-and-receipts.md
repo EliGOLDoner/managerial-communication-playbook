@@ -190,10 +190,9 @@ The same log works at every level. What changes is the scope of the impact and w
 - Align entries to team goals using [OKR and SMART alignment](okr-and-smart-alignment.md).
 
 ## Related
-- [Manager guide: gathering context](manager-guide-gathering-context.md)
-- [Skills and journey mapping](skills-and-journey-mapping.md)
-- [Impact by level](impact-by-level.md)
-- [Co-writing product docs](co-writing-product-docs.md)
-- [Monthly 3-1 log](monthly-3-1-log.md)
+- Example entry: [Impact log entry](examples/impact-log-entry.md)
+- Daily or monthly input: [Monthly 3-1 log](monthly-3-1-log.md)
+- Levels: [Impact by level](impact-by-level.md)
+- Review use: [Review cycle prep](review-cycle-prep.md)
 
-[← Back to Growth and Development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](README.md) · [Main README](../README.md)
