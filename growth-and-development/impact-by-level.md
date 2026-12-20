@@ -190,10 +190,8 @@ Moving from doing the work to enabling it. Receipts shift from "what I designed"
 - Read [co-writing product docs](co-writing-product-docs.md) to see how these receipts appear when planning with product, business, and engineering.
 
 ## Related
-- [Impact log and receipts](impact-log-and-receipts.md)
-- [Skills and journey mapping](skills-and-journey-mapping.md)
-- [Manager guide: gathering context](manager-guide-gathering-context.md)
-- [Co-writing product docs](co-writing-product-docs.md)
-- [OKR and SMART alignment](okr-and-smart-alignment.md)
+- Show your evidence: [Impact log and receipts](impact-log-and-receipts.md)
+- Plan growth: [Individual development plan](individual-development-plan.md)
+- Reviews: [Review cycle prep](review-cycle-prep.md)
 
-[← Back to Growth and Development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](README.md) · [Main README](../README.md)
