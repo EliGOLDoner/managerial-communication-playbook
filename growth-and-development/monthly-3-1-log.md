@@ -49,5 +49,8 @@ Kudos, screenshots, metrics, links, things to raise at review time.
 - Move strong evidence into the impact log.
 
 ## Related
-- [Impact log](impact-log-and-receipts.md)
-- [Individual development plan](individual-development-plan.md)
+- Feeds into: [Impact log and receipts](impact-log-and-receipts.md)
+- Connects to: [Individual development plan](individual-development-plan.md)
+- Context for managers: [Gathering context guide](manager-guide-gathering-context.md)
+
+[← Back to Growth and development](README.md) · [Main README](../README.md)
