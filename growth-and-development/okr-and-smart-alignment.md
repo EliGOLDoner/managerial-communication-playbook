@@ -161,3 +161,10 @@ Use goals to coach, not just to grade.
 ### Questions to ask at check-ins
 - "What has changed since we set this?"
 - "What 
+
+## Related
+- Turn goals into a plan: [Individual development plan](individual-development-plan.md)
+- Track progress: [Monthly 3-1 log](monthly-3-1-log.md)
+- Review time: [Review cycle prep](review-cycle-prep.md)
+
+[← Back to Growth and development](README.md) · [Main README](../README.md)
