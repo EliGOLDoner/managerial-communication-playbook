@@ -62,9 +62,8 @@ Keep one set of notes per person. Share them if the person asks.
 - Turn what you learn into the monthly focus areas in the [3-1 log](monthly-3-1-log.md).
 
 ## Related
-- [Monthly 3-1 log](monthly-3-1-log.md)
-- [Individual development plan](individual-development-plan.md)
-- [Impact log and receipts](impact-log-and-receipts.md)
-- [OKR and SMART alignment](okr-and-smart-alignment.md)
+- Next: [Monthly 3-1 log](monthly-3-1-log.md)
+- Then: [Individual development plan](individual-development-plan.md)
+- Use in meetings: [1:1 agenda](one-on-one-agenda.md)
 
-[← Back to Growth and Development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](README.md) · [Main README](../README.md)
