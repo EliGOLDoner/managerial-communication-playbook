@@ -108,10 +108,8 @@ At the end, summarize what you learned from my answers and suggest one skill to 
 - Use the patterns you find to shape your [individual development plan](individual-development-plan.md).
 
 ## Related
-- [Manager guide: gathering context](manager-guide-gathering-context.md)
-- [Monthly 3-1 log](monthly-3-1-log.md)
-- [Individual development plan](individual-development-plan.md)
-- [Impact log and receipts](impact-log-and-receipts.md)
-- [OKR and SMART alignment](okr-and-smart-alignment.md)
+- Capture evidence: [Impact log and receipts](impact-log-and-receipts.md)
+- Plan next steps: [Individual development plan](individual-development-plan.md)
+- Prompt frameworks used here: RTF and CLEAR (see the `prompt-frameworks` repository)
 
-[← Back to Growth and Development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](README.md) · [Main README](../README.md)
