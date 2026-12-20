@@ -36,3 +36,10 @@ Use a mix. A common guideline is about 70% learning on the job, 20% from other p
 ### 6. Check-ins
 - Monthly: 3-1 log
 - Quarterly: revisit this plan and update the gap map
+
+### 7. Related
+- Reflect first: [Skills and journey mapping](skills-and-journey-mapping.md)
+- Align goals: [OKR and SMART alignment](okr-and-smart-alignment.md)
+- Expectations by role: [Impact by level](impact-by-level.md)
+
+[← Back to Growth and development](README.md) · [Main README](../README.md)
