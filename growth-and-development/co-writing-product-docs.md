@@ -208,10 +208,7 @@ Why this matters:
 - Review which level of scope your trade-offs show in [impact by level](impact-by-level.md).
 
 ## Related
-- [Impact log and receipts](impact-log-and-receipts.md)
-- [Impact by level](impact-by-level.md)
-- [Manager guide: gathering context](manager-guide-gathering-context.md)
-- [Individual development plan](individual-development-plan.md)
-- [OKR and SMART alignment](okr-and-smart-alignment.md)
+- Log the decisions you wrote: [Impact log and receipts](impact-log-and-receipts.md)
+- Discuss in 1:1s: [1:1 agenda](one-on-one-agenda.md)
 
-[← Back to Growth and Development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](README.md) · [Main README](../README.md)
