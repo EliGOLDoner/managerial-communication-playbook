@@ -117,9 +117,9 @@ After the conversation:
 - Keep logging in your [impact log](impact-log-and-receipts.md).
 
 ## Related
-- [Impact log and receipts](impact-log-and-receipts.md)
-- [Impact by level](impact-by-level.md)
-- [OKR and SMART alignment](okr-and-smart-alignment.md)
-- [Manager guide: gathering context](manager-guide-gathering-context.md)
+- Example summary: [Review summary](examples/review-summary.md)
+- Evidence: [Impact log and receipts](impact-log-and-receipts.md)
+- Expectations: [Impact by level](impact-by-level.md)
+- Goals: [OKR and SMART alignment](okr-and-smart-alignment.md)
 
-[← Back to Growth and Development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](README.md) · [Main README](../README.md)
