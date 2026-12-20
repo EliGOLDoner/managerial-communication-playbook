@@ -100,9 +100,8 @@ Use one growth topic each month so every area gets attention.
 - Skipping growth talks until review season.
 
 ## Related
-- [Monthly 3-1 log](monthly-3-1-log.md)
-- [Individual development plan](individual-development-plan.md)
-- [Impact log and receipts](impact-log-and-receipts.md)
-- [Review cycle prep](review-cycle-prep.md)
+- Before the meeting: [Gathering context guide](manager-guide-gathering-context.md)
+- Bring: [Monthly 3-1 log](monthly-3-1-log.md)
+- Feedback: [SBI feedback](../feedback-and-coaching/sbi-feedback.md)
 
-[← Back to Growth and Development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](README.md) · [Main README](../README.md)
