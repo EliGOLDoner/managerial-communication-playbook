@@ -48,4 +48,4 @@ Shipping in two phases let us show early results and kept the team's trust. If I
 - **Implementation:** Phased delivery matched to engineering capacity.
 - **Scope of impact:** The validation pattern was reused in two other forms.
 
-[← Back to Growth and Development](../README.md) · [Main README](../../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](../../README.md)
