@@ -167,4 +167,5 @@ Use goals to coach, not just to grade.
 - Track progress: [Monthly 3-1 log](monthly-3-1-log.md)
 - Review time: [Review cycle prep](review-cycle-prep.md)
 
-[← Back to Growth and development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](/README.md)
+
