@@ -122,4 +122,5 @@ After the conversation:
 - Expectations: [Impact by level](impact-by-level.md)
 - Goals: [OKR and SMART alignment](okr-and-smart-alignment.md)
 
-[← Back to Growth and development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](/README.md)
+
