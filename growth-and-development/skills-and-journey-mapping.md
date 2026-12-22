@@ -112,4 +112,4 @@ At the end, summarize what you learned from my answers and suggest one skill to 
 - Plan next steps: [Individual development plan](individual-development-plan.md)
 - Prompt frameworks used here: RTF and CLEAR (see the `prompt-frameworks` repository)
 
-[← Back to Growth and development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](/README.md)
