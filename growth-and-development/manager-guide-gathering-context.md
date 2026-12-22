@@ -66,4 +66,5 @@ Keep one set of notes per person. Share them if the person asks.
 - Then: [Individual development plan](individual-development-plan.md)
 - Use in meetings: [1:1 agenda](one-on-one-agenda.md)
 
-[← Back to Growth and development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](/README.md)
+
