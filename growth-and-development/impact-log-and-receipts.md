@@ -195,4 +195,6 @@ The same log works at every level. What changes is the scope of the impact and w
 - Levels: [Impact by level](impact-by-level.md)
 - Review use: [Review cycle prep](review-cycle-prep.md)
 
-[← Back to Growth and development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](/README.md)
+
+
