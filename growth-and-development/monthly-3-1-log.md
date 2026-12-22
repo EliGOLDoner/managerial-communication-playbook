@@ -53,4 +53,5 @@ Kudos, screenshots, metrics, links, things to raise at review time.
 - Connects to: [Individual development plan](individual-development-plan.md)
 - Context for managers: [Gathering context guide](manager-guide-gathering-context.md)
 
-[← Back to Growth and development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](/README.md)
+
