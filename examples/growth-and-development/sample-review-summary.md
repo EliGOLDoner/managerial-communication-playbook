@@ -47,4 +47,4 @@ Over the last six months I focused on improving the checkout experience and buil
 - Development focus: Influencing without authority.
 - Support needed: Introductions to leaders in two other teams.
 
-[← Back to Growth and Development](../README.md) · [Main README](../../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](../../README.md)
