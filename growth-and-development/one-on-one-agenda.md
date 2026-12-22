@@ -104,4 +104,5 @@ Use one growth topic each month so every area gets attention.
 - Bring: [Monthly 3-1 log](monthly-3-1-log.md)
 - Feedback: [SBI feedback](../feedback-and-coaching/sbi-feedback.md)
 
-[← Back to Growth and development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](/README.md)
+
