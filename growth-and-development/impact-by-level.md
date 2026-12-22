@@ -194,4 +194,5 @@ Moving from doing the work to enabling it. Receipts shift from "what I designed"
 - Plan growth: [Individual development plan](individual-development-plan.md)
 - Reviews: [Review cycle prep](review-cycle-prep.md)
 
-[← Back to Growth and development](README.md) · [Main README](../README.md)
+[← Back to Growth and development](/growth-and-development/README.md) · [Main README](/README.md)
+
